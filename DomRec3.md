@@ -20,6 +20,7 @@
 ### The Containers
 
 **The Database Connector ---------> (BE Service - Database)**
+[Database Connector Documentation](https://github.com/TheOncher/DomRec3/wiki/DomRec3-%E2%80%90-Database-Connector)
 
 **The Frontend Connector ---------> (FE Service - Frontend GUI)**
 
