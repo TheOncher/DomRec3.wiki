@@ -1,4 +1,4 @@
-# The DomRec3 Database Connector
+# The DomRec3 NetworkDevices Connector
 
 **The NetworkDevices Connector -> (BE Service - NetworkDevices)**
 
