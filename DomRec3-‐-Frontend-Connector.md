@@ -1,4 +1,4 @@
-# The DomRec3 Database Connector
+# The DomRec3 Frontend Connector
 
 **The Frontend Connector ---------> (FE Service - Frontend GUI)**
 
